@@ -4,7 +4,7 @@ A minimal full‑stack example: add products to a wishlist and notify (console) 
 
 ## Credentials (filled as provided)
 - MySQL user: `root`
-- MySQL password: `Anusha@2000`
+- MySQL password: `password`
 - DB name expected: `wishlist_db` (create it if not already)
 
 ```sql
